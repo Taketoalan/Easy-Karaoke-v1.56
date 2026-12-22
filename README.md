@@ -20,6 +20,10 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
   la pestaña letras y guardar) y luego dar click en el boton Karaoke y 
   se mostrara la letra de la cancion en modo karaoke.
 
+## Ventana Principal
+
+![img](/img/001.png)
+
 ## Dependencias
 
 - `gtk+-3.0`
