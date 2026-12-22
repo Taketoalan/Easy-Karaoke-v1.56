@@ -22,7 +22,7 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
 
 ## Ventana Principal
 
-![img](/img/001.png)
+![img](/img/img1.png)
 
 ## Dependencias
 
