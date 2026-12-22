@@ -34,7 +34,7 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
 
 ## Después de dar click en karaoke se muestra el karaoke de la canción
 
-![img](/img/img5)
+![img](/img/img5.png)
 
 ## Acerca de
 
