@@ -28,6 +28,10 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
 
 ![img](/img/img2.png)
 
+## Compatibilidad con Ultrabar2026 (Pestaña Letras (ingresando contenido de archivo.lrc))
+
+![img](/img/img4.png)
+
 ## Acerca de
 
 ![img](/img/img3.png)
