@@ -24,6 +24,10 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
 
 ![img](/img/img1.png)
 
+## Buscando letra de canción
+
+![img](/img/img2.png)
+
 ## Dependencias
 
 - `gtk+-3.0`
