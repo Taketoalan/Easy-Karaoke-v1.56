@@ -62,7 +62,7 @@ make
 ## Ejecución
 
 ```bash
-./karaoke_lyrics
+./Easy-Karaoke-v1.56
 ```
 
 ## Uso
