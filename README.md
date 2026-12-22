@@ -28,6 +28,10 @@ letras de canciones, incluyendo letras sincronizadas (formato LRC) para karaoke.
 
 ![img](/img/img2.png)
 
+## Acerca de
+
+![img](/img/img3.png)
+
 ## Dependencias
 
 - `gtk+-3.0`
